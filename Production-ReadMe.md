@@ -26,7 +26,6 @@ Follow these steps to set up your environment and run the application on a virtu
 2. Create a new device or run an existing one from the list. *Note: The application was developed and tested on a "generic medium_phone" running with Android 16.0 ("Baklava")*
 3. Start the emulator by clicking the play icon next to the device in the list.
 
-![Start Emulator](assets/start_emulator.png)
 
 ### ▶️ Running the Project
 
